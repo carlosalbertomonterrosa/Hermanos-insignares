@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZapSex - Catálogo de Calzado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header corporativo con carrito -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Zap<span>Sex</span></h1>
+                    <p>Calzado con estilo y personalidad</p>
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    🛒 <span id="cartCount">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Grid de productos -->
+        <main>
+            <div class="grid-productos" id="gridProductos">
+                <!-- Los productos se cargarán dinámicamente con JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal para ampliar imágenes -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-image-area">
+                <button class="modal-nav-btn prev-btn-modal">◀</button>
+                <div class="modal-img-container">
+                    <img id="modalImg" src="" alt="Zapato ampliado">
+                </div>
+                <button class="modal-nav-btn next-btn-modal">▶</button>
+            </div>
+            <div class="modal-indicadores">
+                <span id="contadorImg">1 / 4</span>
+            </div>
+            <div class="modal-info">
+                <h3 id="modalNombreZapato"></h3>
+                <div class="modal-precio">
+                    <span class="precio-antiguo" id="modalPrecioAntiguo"></span>
+                    <span class="precio-actual" id="modalPrecioActual"></span>
+                </div>
+                <div class="modal-tallas">
+                    <label>Talla:</label>
+                    <select id="modalTallaSelect">
+                        <option value="">Selecciona talla</option>
+                        <option value="36">36</option>
+                        <option value="37">37</option>
+                        <option value="38">38</option>
+                        <option value="39">39</option>
+                        <option value="40">40</option>
+                        <option value="41">41</option>
+                        <option value="42">42</option>
+                        <option value="43">43</option>
+                        <option value="44">44</option>
+                    </select>
+                </div>
+                <button id="modalAgregarCarritoBtn" class="btn-agregar-carrito">AGREGAR AL CARRITO 🛒</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal del carrito de compras -->
+    <div id="cartModal" class="cart-modal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h2>🛒 Mi Carrito</h2>
+                <span class="close-cart">&times;</span>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="cart-vacio">El carrito está vacío</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0</span>
+                </div>
+                <button id="checkoutBtn" class="btn-checkout">FINALIZAR COMPRA</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
